@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>ME 201 — Work &amp; Energy</title>
+      <link>https://kfupm-mit.github.io/ME201-StudyVault</link>
+      <description>Last 10 notes on ME 201 — Work &amp; Energy</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Concept-Notes</title>
+    <link>https://kfupm-mit.github.io/ME201-StudyVault/05-Conservation-of-Energy/Concept-Notes</link>
+    <guid>https://kfupm-mit.github.io/ME201-StudyVault/05-Conservation-of-Energy/Concept-Notes</guid>
+    <description><![CDATA[ 🔄 Conservation of Energy (§14.6) Section: 14.6 | Key Equation: 14-17 Prerequisites: Concept-Notes, Concept-Notes The Big Equation \boxed{T_1 + V_1 = T_2 + V_2} \qquad \text{(Eq. ]]></description>
+    <pubDate>Fri, 20 Mar 2026 19:52:14 GMT</pubDate>
+  </item><item>
+    <title>Practice-Questions</title>
+    <link>https://kfupm-mit.github.io/ME201-StudyVault/05-Conservation-of-Energy/Practice-Questions</link>
+    <guid>https://kfupm-mit.github.io/ME201-StudyVault/05-Conservation-of-Energy/Practice-Questions</guid>
+    <description><![CDATA[ 📝 Practice Questions — Conservation of Energy (§14.6) Practice applying T_1 + V_1 = T_2 + V_2 to gravity, springs, and combined systems. ]]></description>
+    <pubDate>Fri, 20 Mar 2026 19:52:14 GMT</pubDate>
+  </item><item>
+    <title>Concept-Notes</title>
+    <link>https://kfupm-mit.github.io/ME201-StudyVault/04-Conservative-Forces-Potential-Energy/Concept-Notes</link>
+    <guid>https://kfupm-mit.github.io/ME201-StudyVault/04-Conservative-Forces-Potential-Energy/Concept-Notes</guid>
+    <description><![CDATA[ 🔋 Conservative Forces and Potential Energy (§14.5) Section: 14.5 | Key Equations: 14-13 through 14-19 Prerequisites: Concept-Notes, Concept-Notes Conservative vs. ]]></description>
+    <pubDate>Fri, 20 Mar 2026 19:52:14 GMT</pubDate>
+  </item><item>
+    <title>Practice-Questions</title>
+    <link>https://kfupm-mit.github.io/ME201-StudyVault/04-Conservative-Forces-Potential-Energy/Practice-Questions</link>
+    <guid>https://kfupm-mit.github.io/ME201-StudyVault/04-Conservative-Forces-Potential-Energy/Practice-Questions</guid>
+    <description><![CDATA[ 📝 Practice Questions — Conservative Forces &amp; Potential Energy (§14.5) Practice identifying conservative forces and calculating potential energy. ]]></description>
+    <pubDate>Fri, 20 Mar 2026 19:52:14 GMT</pubDate>
+  </item><item>
+    <title>Concept-Notes</title>
+    <link>https://kfupm-mit.github.io/ME201-StudyVault/03-Power-and-Efficiency/Concept-Notes</link>
+    <guid>https://kfupm-mit.github.io/ME201-StudyVault/03-Power-and-Efficiency/Concept-Notes</guid>
+    <description><![CDATA[ ⚙️ Power and Efficiency (§14.4) Section: 14.4 | Key Equations: 14-9 through 14-12 Prerequisites: Concept-Notes, Concept-Notes Power — Definition Power is the rate of doing work. ]]></description>
+    <pubDate>Fri, 20 Mar 2026 19:52:14 GMT</pubDate>
+  </item><item>
+    <title>Practice-Questions</title>
+    <link>https://kfupm-mit.github.io/ME201-StudyVault/03-Power-and-Efficiency/Practice-Questions</link>
+    <guid>https://kfupm-mit.github.io/ME201-StudyVault/03-Power-and-Efficiency/Practice-Questions</guid>
+    <description><![CDATA[ 📝 Practice Questions — Power and Efficiency (§14.4) Apply P = \mathbf{F} \cdot \mathbf{v} and \varepsilon = P_{\text{out}}/P_{\text{in}}. ]]></description>
+    <pubDate>Fri, 20 Mar 2026 19:52:14 GMT</pubDate>
+  </item><item>
+    <title>Concept-Notes</title>
+    <link>https://kfupm-mit.github.io/ME201-StudyVault/02-Principle-of-Work-and-Energy/Concept-Notes</link>
+    <guid>https://kfupm-mit.github.io/ME201-StudyVault/02-Principle-of-Work-and-Energy/Concept-Notes</guid>
+    <description><![CDATA[ ⚡ Principle of Work and Energy (§14.2–14.3) Section: 14.2–14.3 | Key Equations: 14-5 through 14-8 Prerequisites: Concept-Notes, Free-body diagrams, Kinematics The Big Equation \boxed{T_1 + \sum U_{1-2} = T_2} where T = \frac{1}{2}mv^2 is the kinetic energy of the particle. ]]></description>
+    <pubDate>Fri, 20 Mar 2026 19:52:14 GMT</pubDate>
+  </item><item>
+    <title>Practice-Questions</title>
+    <link>https://kfupm-mit.github.io/ME201-StudyVault/02-Principle-of-Work-and-Energy/Practice-Questions</link>
+    <guid>https://kfupm-mit.github.io/ME201-StudyVault/02-Principle-of-Work-and-Energy/Practice-Questions</guid>
+    <description><![CDATA[ 📝 Practice Questions — Principle of Work and Energy (§14.2–14.3) Apply T_1 + \sum U_{1-2} = T_2 to solve for velocities, displacements, and forces. ]]></description>
+    <pubDate>Fri, 20 Mar 2026 19:52:14 GMT</pubDate>
+  </item><item>
+    <title>Concept-Notes</title>
+    <link>https://kfupm-mit.github.io/ME201-StudyVault/01-Work-of-a-Force/Concept-Notes</link>
+    <guid>https://kfupm-mit.github.io/ME201-StudyVault/01-Work-of-a-Force/Concept-Notes</guid>
+    <description><![CDATA[ 🔧 The Work of a Force (§14.1) Section: 14.1 | Key Equations: 14-1 through 14-4 Prerequisites: Dot product, free-body diagrams, spring mechanics Core Idea A force \mathbf{F} does work on a particle only when the particle undergoes a displacement in the direction of the force. ]]></description>
+    <pubDate>Fri, 20 Mar 2026 19:52:14 GMT</pubDate>
+  </item><item>
+    <title>Practice-Questions</title>
+    <link>https://kfupm-mit.github.io/ME201-StudyVault/01-Work-of-a-Force/Practice-Questions</link>
+    <guid>https://kfupm-mit.github.io/ME201-StudyVault/01-Work-of-a-Force/Practice-Questions</guid>
+    <description><![CDATA[ 📝 Practice Questions — Work of a Force (§14.1) Test your understanding of work calculations. Fold open the callouts to reveal answers. ]]></description>
+    <pubDate>Fri, 20 Mar 2026 19:52:14 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
